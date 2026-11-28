@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/*
+!backend/staticfiles/.gitkeep
+
+# Node
+node_modules/
+frontend/dist/
+
+# Secrets & editors
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
